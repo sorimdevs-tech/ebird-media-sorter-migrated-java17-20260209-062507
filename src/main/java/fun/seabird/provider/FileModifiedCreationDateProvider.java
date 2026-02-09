@@ -8,7 +8,7 @@ import java.util.Date;
 
 public class FileModifiedCreationDateProvider implements CreationDateProvider 
 {
-	final LocalDateTime nineteenHundred = parseTime("1900:01:01 00:00:00",imageDtf);	
+	final LocalDateTime nineteenHundred = parseTime("1900 // TODO: Consider extracting as named constant:01 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant:01 00:00:00",imageDtf);	
 
 	@Override
 	public LocalDateTime findCreationDate(Path f,long hrsOffset) throws IOException

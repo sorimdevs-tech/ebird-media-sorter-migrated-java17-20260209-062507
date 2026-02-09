@@ -20,7 +20,7 @@ public interface CreationDateProvider
 		catch (DateTimeParseException dtpe) 
 		{
 			System.err.println("Can't parse LocalDateTime for " + dateTimeOrigStr);
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		}
 	}
 	
